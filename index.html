@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON in JS</title>
+</head>
+<body>
+    <h2>JSON in JS</h2>
+    <p id="result"></p>
+    <p id="result2"></p>
+
+    <script>
+        var student = {
+            "name": "Penguin",
+            "age": 12,
+            "Country": "Antarctica"
+        }
+
+        var myJSON=JSON.stringify(student);
+        document.getElementById("result").innerHTML=myJSON;
+
+        var NewObject=JSON.parse(myJSON);
+        document.getElementById("result2").innerHTML=`${NewObject.name}<br>${NewObject.age}<br>${NewObject.Country}`
+    </script>
+</body>
+</html>
